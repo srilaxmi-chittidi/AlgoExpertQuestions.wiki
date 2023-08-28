@@ -6,4 +6,27 @@ You're given an array of these dishes and a target combined flavor profile. Writ
 
 All dishes will have a positive or negative flavor profile; there are no dishes with a 0 value. For simplicity, you can assume that there will be at most one best solution. If there is't a valid solution, your function should return [0,0]. The returned array should be sorted, meaning the sweet dish should always come first.
 
+* Sample Input :-
+                 dishes = [-3,-5,1,7] 
+                 target = 8
+  Output : -
+                 [-3, 7]
+
+
+* Sample Input :-
+                 dishes = [3,5,7,2,6,8,1] 
+                 target = 10
+  Output : -
+                 [0, 0] // There is no sweet dishes
+
+
+* Sample Input :-
+                 dishes = [2,5,-4,-7,12,100,-25] 
+                 target = -20
+  Output : -
+                 [-25, 5]
+
+
+
+
 
