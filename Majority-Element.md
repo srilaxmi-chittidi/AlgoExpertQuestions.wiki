@@ -7,3 +7,12 @@ You can assume that the input array will always have a majority element.
 Sample Input : array = [1,2,3,2,2,1,2]
 
 Output : 2 // 2 occurs in 4/7 array indices, making it the majority element
+
+Test case 1: array : [2]
+Test case 1: array : [2]
+Test case 1: array : [2]
+Test case 1: array : [2]
+Test case 1: array : [2]
+Test case 1: array : [2]
+Test case 1: array : [2]
+Test case 1: array : [2]
